@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton+SC&display=swap');
+
+.iosevka-charon-mono-medium {
+  font-family: "Iosevka Charon Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+html,
+body {
+  margin: 0px;
+  padding: 0px;
+  overflow-x: hidden;
+}
+
+/* navigation bar starts */
+
+.home-title{
+  border-bottom: 1px solid rgb(248, 244, 244) ;
+}
+
+a:link{
+  text-decoration: none;
+}
+
+.meeting-btn{
+  background-color: rgba(224, 71, 0) !important;
+  border-radius: 10px !important;
+}
+
+.contact-link{
+  color:rgba(224, 71, 0) ;
+  text-decoration: none;
+}
+a{
+  color: black;
+}
+@media screen and (max-width: 768px) {
+  .home-title{
+    display: none !important;
+  }
+  .home-link{
+    margin-left: 20px;
+    overflow: scroll;
+  }
+  .menu-btn{
+    display: none !important;
+  }
+  .menu-area{
+    display: none !important;
+  }
+  .list-group{
+    overflow-x: scroll;
+  }
+  .list-group::-webkit-scrollbar {
+  display: none;
+}
+}
+
+.contact-arrow{
+  color:rgba(224, 71, 0)  ;
+}
+
+/* navigation bar ends */
+
+/*advertisement container starts */
+
+.btn-quote{
+   height: 50px;
+   width: 150px;
+   border: 0px;
+   border-radius: 15px;
+   background-color: rgba(224, 71, 0);
+   color: white;
+}
+.btn-start{
+   height: 50px;
+   width: 150px;
+   border: 1px solid rgba(224, 71, 0);
+   border-radius: 15px;
+   margin-left: 25px;
+   font-weight: 500;
+}
+
+.banner-section{
+  background-color: rgba(242, 242, 242);
+ 
+}
+.banner-img{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (max-width: 768px) {
+  .banner-section{
+    display: flex;
+    flex-direction: column;
+  }
+  
+}
+
+@media screen and (max-width: 768px) {
+  .banner-btn{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+  .btn-start{
+    margin-left: 0px !important ;
+    margin-top: 10px;
+    
+  }
+}
+
+.img-container{
+  /* height: 50%; */
+  width: 85%;
+}
+@media screen and (max-width: 768px) {
+  .img-container{
+  max-width: 220%;
+  
+}
+
+}
+
+/* advertisement container ends */
+
+/* service container starts*/
+
+.pre-title{
+  display: flex;
+    align-content: center;
+    gap: 10px;
+    font-size: 20px;
+    color: #1C2539;
+    margin-bottom: 10px;
+
+}
+
+.title-1{
+  text-align: center;
+
+}
+
+.para{
+  text-align: center;
+}
+
+.btn-read{
+  width:150px;
+  height: 50px;
+  border: 0;
+  border-radius: 15px;
+  background-color: white;
+}
+
+.service-container{
+  background-color:rgba(242, 242, 242) ;
+}
+
+.service-img{
+  background-color: white;
+  border: 1px solid white;
+  padding: 5px;
+
+}
+
+.img-box{
+  max-width: fit-content;
+  padding: 15px;
+  height: 50%;
+  background-color: #20282D;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 768px){
+  .service{
+    display: flex;
+    flex-direction: column;
+  }
+  .choose-us{
+    padding: 25px !important;
+    margin-left: 0px !important;
+  }
+  .contact-btn-container{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  }
+
+}
+
+h3{
+  text-align: center;
+}
+
+/* service container ends */
+
+.btn-contact{
+  height: 50px;
+   width: 150px;
+   border: 0px;
+   border-radius: 15px;
+   background-color: rgba(224, 71, 0);
+   color: white;
+}
+
+.our-clients{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.our-clients-heading{
+  font-size: larger;
+  font-weight: 500;
+}
+.horizontal-rule{
+    border: 2px solid black;
+    color: black !important;
+    opacity: 1;
+    width: 33%;
+}
+@media screen and (max-width: 768px){
+  .horizontal-rule{
+    display: none;
+  }
+}
+
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background-color: white;
+}
+
+@media screen and (max-width: 768px){
+  .brand{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    padding-left: 50px;
+  }
+}
+
+
+
+.account-container{
+    background-color: rgba(32, 40, 45);
+    border-radius: 15px;
+    padding: 89px 66px;
+}
+.acc-pic{
+  background-color: rgba(62, 72, 78);
+  color: white;
+  height: 51px;
+  width: 50px;
+  padding: 15px;
+  border-radius: 10px;
+
+}
+
+.heading{
+  font-size: 48px;
+}
+
+.sub-heading{
+  font-size: 24px;
+}
+
+.txt-info{
+  color:#6c757d !important;
+}
+
+input{
+  height: 55px;
+    border-radius: 15px;
+    background: #F6F6F6;
+    border: none;
+    font-size: 16px;
+    color: #5D666F;
+}
+
+.form-select{
+  height: 55px;
+    border-radius: 15px;
+    background: #F6F6F6;
+    border: none;
+    font-size: 16px;
+    color: #5D666F !important;
+}
+
+.getin-touch{
+  background-color: rgba(242, 242, 242) ;
+}
+@media screen and (max-width: 768px){
+  .message-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.footer{
+  background-color: rgba(32, 40, 45);
+}
+
+.footer-icon{
+  background-color: rgba(62, 72, 78) !important;
+    color: white !important;
+    height: 51px !important;
+    width: 50px !important;
+    padding: 15px !important;
+    border-radius: 10px !important;
+}
+
+.footer-link{
+ 
+  background-color: rgba(32, 40, 45) !important;
+}
+
+.footer-img{
+ color:#5D666F;
+ font-style: normal;
+ font-weight: 400;
+}
+
+.copyright{
+  background-color: rgba(32, 40, 45);
+  border-top: 1px solid #3D4352;
+}
+
+.copy-link{
+  background-color: rgba(32, 40, 45) !important;
+}
+
+@media screen and (max-width: 768px){
+  .copyright-ivena{
+    place-items: center;
+  }
+  .ivena-policy{
+    width :92% !important;
+  }
+}
+
+.abt-txt{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: red;
+  padding: 50px;
+  margin: 50px;
+}
+
+.abt-logo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  margin: 50px;
+}
+
+.service-form{
+  background-color: rgba(224, 71, 0);
+  border-radius: 15px;
+}
+
+.service-btn{
+  background-color: #1C2539;
+  color: white;
+ 
+}
+.service-service{
+  width: 50%;
+  padding: 100px;
+  
+  
+}
+@media screen and (max-width: 768px){
+  .service-service{
+    width:100%;
+    padding: 15px;
+  }
+}
+@media screen and (max-width:768px){
+  .getin-touch{
+    padding: 0 !important;
+  }
+}
+
+@media screen and (max-width:768px){
+  .brand{
+    width: 70%;
+    row-gap: 20px;
+    padding: 10px !important;
+    margin-left: 75px;
+  }
+}
